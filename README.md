@@ -22,6 +22,7 @@ Through this project, I practiced:
 ## 🌐 API Used
 - **Rick and Morty API**  
   Public API providing character data including name, image, species, and status.
+  The Api that is used "https://rickandmortyapi.com/api"
 
 ## 🛠️ Tech Stack
 - **Flutter**
